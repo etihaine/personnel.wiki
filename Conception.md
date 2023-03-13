@@ -1,9 +1,8 @@
 Modèle Conceptuel de Données
 ===
-![Personnel](https://user-images.githubusercontent.com/91618272/205619648-42ec11d4-dfa6-440c-8e9f-3a6f1efa5df9.svg)
+![Personnel](https://user-images.githubusercontent.com/91618272/224674306-ec76e00e-4f1a-4293-b012-8b22eccd9751.svg)
 
 Modèle Logique de Données Relationnel 
 ====
-**EMPLOYÉ** (<ins>Id_E</ins>, Nom_Employé, Prenom, Password, mail, _#Id_L_)<br>
-**GESTION_PERSONNEL** (<ins>Id_GP</ins>, Existe, _#Id_GP.1_, _#Id_E_)<br>
-**LIGUE** (<ins>Id_L</ins>, Nom_Ligue, _#Id_GP_, _#Id_E_)
+**EMPLOYE** (<ins>id_employe</ins>, nom_employe, prenom_employe, password, mail, date_arrivee, date_depart, _#id_ligue_)<br>
+**LIGUE** (<ins>id_ligue</ins>, nom_ligue, _#id_employe_)
